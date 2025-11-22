@@ -1,0 +1,15 @@
+{
+  "$schema": "https://github.com/Roll20/roll20-api-scripts/blob/master/script.json.schema",
+  "name": "5e 2024 Roll HP",
+  "script": "5e2024_rollhp.js",
+  "version": "1.0",
+  "description": "Roll NPC HP formula for selected tokens (5E 2024/Beacon-based sheets) and apply rolled HP to token bar1",
+  "authors": "aikepah",
+  "roll20userid": "",
+  "dependencies": [],
+  "modifies": {
+    "bar1_value": "write",
+    "bar1_max": "write"
+  },
+  "previousversions": []
+}
