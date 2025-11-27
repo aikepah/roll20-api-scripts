@@ -1,0 +1,8 @@
+{
+  "name": "Token Ping",
+  "script": "token_ping.js",
+  "version": "1.0",
+  "previousversions": [],
+  "description": "Ping a token's location and optionally move everyone's view to it.\n\nAPI Commands:\n  - !token-ping <token-id> : Ping the token and (GM only) move all players to it.",
+  "authors": "aikepah"
+}
